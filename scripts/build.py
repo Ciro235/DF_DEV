@@ -34,49 +34,88 @@ def mail(lang):
 
 SERVICES = {
 "automation": {
-"es": {"title":"Automatización con IA", "lead":"Para solicitudes, documentos y tareas que vuelven a repetirse.",
-"desc":"Conectamos los pasos que hoy haces a mano para que la información llegue organizada a la persona adecuada.",
+"es": {"title":"Automatización con IA", "lead":"Para las tareas que tu equipo repite cada semana.",
+"desc":"Automatizamos avisos, registros y reportes para que no dependan de copiar, pegar y acordarse.",
+"before":"Llega un pedido por correo y alguien lo copia a una hoja, avisa a quien lo atiende y apunta que hay que hacer seguimiento.",
+"after":"La IA lee el correo y prepara el registro, quien lo atiende recibe el aviso para revisarlo y, si sigue sin respuesta, salta un recordatorio.",
 "problems":["Copias los mismos datos entre formularios, documentos y correo.","Los avisos y el seguimiento dependen de que alguien se acuerde.","Preparar un reporte implica reunir información de varias herramientas."],
-"deliverables":["Mapa del proceso y sus puntos de revisión.","Flujo configurado con los conectores acordados.","Pruebas de los recorridos, errores y excepciones definidos.","Documentación de uso y accesos incluidos en la propuesta."],
+"deliverables":["Un mapa de tu proceso y de los puntos que conviene revisar a mano.","El flujo configurado con tus herramientas.","Pruebas del recorrido normal, los errores y las excepciones.","Una guía de uso y los accesos que recoja la propuesta."],
 "inputs":["Qué haces hoy y qué quieres mejorar.","Herramientas que utilizas y permisos disponibles.","Los datos del proceso, sin información sensible."],
 "scope":"Utilizamos IA cuando aporta valor al proceso. Si basta con reglas claras, no añadimos complejidad. Los envíos y decisiones sensibles pueden incluir revisión humana."},
-"en": {"title":"AI automation", "lead":"For requests, documents and tasks that keep coming back.",
-"desc":"We connect the steps you handle manually so information reaches the right person in an organized way.",
+"en": {"title":"AI automation", "lead":"For the tasks your team repeats every week.",
+"desc":"We automate alerts, records and reports so they no longer depend on copying, pasting and remembering.",
+"before":"An order arrives by email and someone copies it into a spreadsheet, tells whoever handles it and notes that it needs a follow-up.",
+"after":"AI reads the email and drafts the record, the right person is notified to review it and, if it is still unanswered, a reminder goes out.",
 "problems":["You copy the same data between forms, documents and email.","Reminders and follow-up depend on someone remembering.","Preparing a report means gathering information from several tools."],
-"deliverables":["A process map with agreed review points.","A configured workflow with the agreed connectors.","Tests for the defined workflows, errors and exceptions.","Usage documentation and the access details included in the proposal."],
+"deliverables":["A map of your process and the points worth checking by hand.","The workflow set up with your tools.","Tests for the normal path, errors and exceptions.","A usage guide and the access details set out in the proposal."],
 "inputs":["What you do today and what you want to improve.","The tools you use and available permissions.","Process data without sensitive information."],
 "scope":"We use AI where it adds value. If clear rules are enough, we keep the process simple. Sensitive messages and decisions can include human review."}},
 "web": {
 "es": {"title":"Desarrollo web", "lead":"Una web que explica lo que haces y facilita el siguiente paso.",
-"desc":"Creamos sitios y aplicaciones adaptados a tu negocio, con contenido comprensible, navegación clara y atención al móvil.",
+"desc":"Creamos webs y aplicaciones que se entienden rápido, se usan bien desde el móvil y facilitan que te contacten.",
+"before":"Quien visita tu web no tiene claro qué ofreces y, si escribe, tienes que preguntarle lo básico.",
+"after":"Cada servicio se entiende en su página y el formulario pide los datos que necesitas para responder.",
 "problems":["Tu oferta no se entiende rápidamente.","Contactar exige demasiados pasos o depende de enlaces poco claros.","Necesitas gestionar solicitudes o información desde una web propia."],
-"deliverables":["Estructura de páginas y contenido acordados.","Diseño adaptable a móvil, tableta y escritorio.","Formularios e integraciones incluidos en el alcance.","Metadatos, comprobaciones de accesibilidad y documentación de entrega."],
+"deliverables":["La estructura de páginas y los textos, definidos contigo.","Un diseño adaptado a móvil, tableta y escritorio.","Los formularios e integraciones que incluya el alcance.","Metadatos, comprobaciones de accesibilidad y documentación de entrega."],
 "inputs":["Tu oferta, tu público y el objetivo de la web.","Marca, textos y materiales disponibles.","Qué debe ocurrir cuando una persona visita o contacta."],
 "scope":"Acordamos contenido, funcionalidades y alojamiento antes de empezar. Los dominios, licencias y servicios externos se identifican por separado. No prometemos posiciones en buscadores."},
 "en": {"title":"Web development", "lead":"A website that explains what you do and makes the next step easy.",
-"desc":"We build websites and applications around your business, with clear content, straightforward navigation and attention to mobile users.",
+"desc":"We build websites and applications that are quick to understand, work well on phones and make it easy to contact you.",
+"before":"Visitors are not sure what you offer and, when they write, you have to ask them the basics.",
+"after":"Each service is clear on its own page and the form asks for the details you need to reply.",
 "problems":["Visitors do not quickly understand your offer.","Getting in touch takes too many steps or relies on unclear links.","You need to manage requests or information through your own website."],
-"deliverables":["An agreed page structure and content.","A layout for mobile, tablet and desktop.","The forms and integrations included in the scope.","Metadata, accessibility checks and handover documentation."],
+"deliverables":["Page structure and copy, defined with you.","A layout for mobile, tablet and desktop.","The forms and integrations covered by the scope.","Metadata, accessibility checks and handover documentation."],
 "inputs":["Your offer, your audience and the website's purpose.","Your brand, copy and available materials.","What should happen when someone visits or contacts you."],
 "scope":"We agree on content, functionality and hosting before starting. Domains, licenses and external services are identified separately. We do not promise search rankings."}},
 "integrations": {
 "es": {"title":"Integraciones a medida", "lead":"Para que tus herramientas compartan la información que necesitas.",
-"desc":"Conectamos formularios, correo, CRM y APIs para reducir el trabajo de trasladar datos de un sistema a otro.",
+"desc":"Conectamos formularios, correo, CRM y APIs para que no tengas que escribir el mismo dato dos veces.",
+"before":"Un cliente cambia de teléfono, lo actualizas en el CRM y la hoja de facturación sigue con el antiguo.",
+"after":"Lo cambias en un sitio y se actualiza en las herramientas conectadas.",
 "problems":["La misma información cambia en una herramienta y queda desactualizada en otra.","Tu equipo comprueba manualmente si una solicitud ha llegado.","Necesitas conectar una API con tu proceso interno."],
-"deliverables":["Diseño del intercambio de información y campos.","Conexiones con los sistemas acordados.","Validación, manejo de errores y pruebas del recorrido.","Documentación de credenciales, límites y mantenimiento previsto."],
+"deliverables":["El diseño de qué datos viajan, desde dónde y hacia dónde.","Las conexiones entre tus sistemas.","Validación, manejo de errores y pruebas del recorrido.","Documentación de credenciales, límites y mantenimiento previsto."],
 "inputs":["Qué herramientas hay que conectar.","Qué datos se intercambian y cuál es su origen.","Documentación de APIs y accesos autorizados."],
 "scope":"La viabilidad depende de las APIs, permisos y límites del proveedor. Comprobamos esos requisitos antes de cerrar el alcance y mantenemos las credenciales fuera del código."},
 "en": {"title":"Custom integrations", "lead":"So your tools share the information you need.",
-"desc":"We connect forms, email, CRMs and APIs to reduce the work of moving data between systems.",
+"desc":"We connect forms, email, CRMs and APIs so you do not have to type the same data twice.",
+"before":"A customer changes their phone number, you update the CRM and the billing sheet keeps the old one.",
+"after":"You change it in one place and it updates across the connected tools.",
 "problems":["Information changes in one tool but stays out of date in another.","Your team manually checks whether a request has arrived.","You need to connect an API to your internal workflow."],
-"deliverables":["A design for the data exchange and fields.","Connections to the agreed systems.","Validation, error handling and workflow tests.","Documentation of credentials, limits and planned maintenance."],
+"deliverables":["A design of which data moves, from where and to where.","The connections between your systems.","Validation, error handling and workflow tests.","Documentation of credentials, limits and planned maintenance."],
 "inputs":["Which tools need to connect.","What data is exchanged and where it comes from.","API documentation and authorized access."],
 "scope":"Feasibility depends on the provider's APIs, permissions and limits. We check these before agreeing on scope and keep credentials out of the code."}}
 }
 
+def example(d, lang):
+    rows = [(t("Antes","Before",lang), d["before"]), (t("Después","After",lang), d["after"])]
+    return '<dl class="example">'+''.join('<div><dt>'+k+'</dt><dd>'+esc(v)+'</dd></div>' for k,v in rows)+'</dl>'
+
+# Proyectos publicados. Para sumar uno: otra entrada aquí y sus capturas en public/images/projects/<slug>-640.webp y -1280.webp.
+PROJECTS = [
+{"slug":"fl-sanitaria", "name":"FL Sanitaria", "url":"https://fl-sanitaria.com/", "services":["web"],
+"es": {"kind":"Web con panel de administración",
+"summary":"Plomería y sanitaria en Montevideo. La web está pensada para que quien tiene una pérdida o un desagüe tapado escriba por WhatsApp desde el móvil.",
+"features":["Una página para cada uno de sus siete servicios.","WhatsApp a un toque en la cabecera y la portada.","Galería de trabajos ordenada por álbumes.","Panel privado para cambiar fotos, preguntas frecuentes, contacto y promociones sin tocar código."]},
+"en": {"kind":"Website with an admin panel",
+"summary":"Plumbing services in Montevideo. The website is designed so that someone with a leak or a blocked drain can message on WhatsApp from their phone.",
+"features":["A page for each of its seven services.","WhatsApp one tap away in the header and the hero.","A gallery of jobs organized by album.","A private panel to change photos, FAQs, contact details and promotions without touching code."]}},
+]
+
 def hero_art(key):
     base = "/images/heroes/" + key
     return '<figure class="hero-art"><img src="'+base+'-1280.webp" srcset="'+base+'-640.webp 640w, '+base+'-1280.webp 1280w" sizes="(max-width: 800px) 110px, 360px" width="1280" height="853" alt="" fetchpriority="high" decoding="async"></figure>'
+
+
+def projects_section(lang, service=None):
+    items = [p for p in PROJECTS if service is None or service in p["services"]]
+    if not items:
+        return ''
+    cards = []
+    for p in items:
+        d = p[lang]
+        base = "/images/projects/" + p["slug"]
+        cards.append('<article class="project"><img src="'+base+'-1280.webp" srcset="'+base+'-640.webp 640w, '+base+'-1280.webp 1280w" sizes="(max-width: 800px) 92vw, 640px" width="1280" height="853" alt="'+esc(t("Portada de la web de ","Homepage of the ",lang)+p["name"]+t(""," website",lang),quote=True)+'" loading="lazy" decoding="async"><div><p class="project-kind">'+d["kind"]+'</p><h3>'+p["name"]+'</h3><p>'+d["summary"]+'</p><ul>'+''.join('<li>'+esc(i)+'</li>' for i in d["features"])+'</ul><a class="text-link" href="'+p["url"]+'" target="_blank" rel="noopener">'+t("Visitar la web","Visit the website",lang)+'</a></div></article>')
+    return '<section id="projects" class="shell projects"><h2>'+t("Proyectos","Our work",lang)+'</h2>'+''.join(cards)+'</section>'
 
 
 def team_section(lang):
@@ -118,10 +157,10 @@ def home(lang):
     cards = []
     for key in SERVICES:
         d = SERVICES[key][lang]
-        cards.append('<article class="service-card"><h3>'+d["title"]+'</h3><p>'+d["desc"]+'</p><ul>'+''.join('<li>'+esc(item)+'</li>' for item in d["deliverables"][:2])+'</ul>'+link(key,t("Ver entregables y requisitos","View deliverables and requirements",lang),lang)+'</article>')
-    hero = '<section class="hero shell"><div class="hero-copy"><h1>'+t("Desarrollo web y <em>automatización.</em>","Web development <em>and automation.</em>",lang)+'</h1><p class="intro">'+t("Creamos webs y conectamos formularios, correo, CRM y APIs para reducir las tareas manuales de tu equipo.","We build websites and connect forms, email, CRMs and APIs to reduce your team’s manual work.",lang)+'</p><div class="actions">'+link("contact",t("Cuéntanos qué necesitas","Tell us what you need",lang),lang,"button")+'</div></div>'+hero_art('home')+'</section>'
-    services = '<section id="services" class="shell services"><h2>'+t("Qué hacemos y qué recibes","What we build and deliver",lang)+'</h2><div class="service-layout">'+''.join(cards)+'</div></section>'
-    return hero + services + faq(lang) + contact_section(lang)
+        cards.append('<article class="service-card"><h3>'+d["title"]+'</h3><p>'+d["desc"]+'</p><p class="example-label">'+t("Por ejemplo","For example",lang)+'</p>'+example(d,lang)+link(key,t("Ver qué incluye","See what is included",lang),lang)+'</article>')
+    hero = '<section class="hero shell"><div class="hero-copy"><h1>'+t("Menos tareas a mano <em>en tu pyme.</em>","Less busywork <em>in your business.</em>",lang)+'</h1><p class="intro">'+t("Hacemos webs y conectamos tus formularios, correo y CRM para que no tengas que copiar datos de un sitio a otro.","We build websites and connect your forms, email and CRM so you do not have to copy data from one place to another.",lang)+'</p><div class="actions">'+link("contact",t("Cuéntanos qué necesitas","Tell us what you need",lang),lang,"button")+'</div></div>'+hero_art('home')+'</section>'
+    services = '<section id="services" class="shell services"><h2>'+t("En qué te ayudamos","How we can help",lang)+'</h2><div class="service-layout">'+''.join(cards)+'</div></section>'
+    return hero + services + projects_section(lang) + faq(lang) + contact_section(lang)
 
 
 def contact_cta(lang):
@@ -131,7 +170,7 @@ def contact_cta(lang):
 def service_page(key, lang):
     d=SERVICES[key][lang]
     section = lambda title,items: '<article><h2>'+title+'</h2><ul>'+''.join('<li>'+esc(i)+'</li>' for i in items)+'</ul></article>'
-    return '<section class="shell page-intro"><a class="text-link" href="'+path("home",lang)+'#services">'+t("Volver a servicios","Back to services",lang)+'</a><h1>'+d["title"]+'</h1><p class="lead">'+d["lead"]+'</p><p>'+d["desc"]+'</p>'+link("contact",t("Hablar de este proyecto","Discuss this project",lang),lang,"button")+'</section><section class="shell content-grid">'+section(t("Qué recibes","What you receive",lang),d["deliverables"])+section(t("Cuándo tiene sentido","When it makes sense",lang),d["problems"])+section(t("Qué necesitamos de ti","What we need from you",lang),d["inputs"])+'<article><h2>'+t("Un alcance acordado","An agreed scope",lang)+'</h2><p>'+d["scope"]+'</p></article></section>'+contact_cta(lang)
+    return '<section class="shell page-intro"><a class="text-link" href="'+path("home",lang)+'#services">'+t("Volver a servicios","Back to services",lang)+'</a><h1>'+d["title"]+'</h1><p class="lead">'+d["lead"]+'</p><p>'+d["desc"]+'</p>'+link("contact",t("Hablar de este proyecto","Discuss this project",lang),lang,"button")+'</section><section class="shell service-example"><h2>'+t("Un ejemplo","An example",lang)+'</h2>'+example(d,lang)+'</section>'+projects_section(lang,key)+'<section class="shell content-grid">'+section(t("Qué recibes","What you receive",lang),d["deliverables"])+section(t("Cuándo tiene sentido","When it makes sense",lang),d["problems"])+section(t("Qué necesitamos de ti","What we need from you",lang),d["inputs"])+'<article><h2>'+t("Un alcance acordado","An agreed scope",lang)+'</h2><p>'+d["scope"]+'</p></article></section>'+contact_cta(lang)
 
 def legal_page(key, lang):
     title = t("Privacidad", "Privacy", lang) if key == "privacy" else t("Aviso legal", "Legal notice", lang)
@@ -156,7 +195,7 @@ def page(key, lang, content):
         "privacy":t("Privacidad","Privacy",lang),
         "legal":t("Aviso legal","Legal notice",lang),
     }[key]
-    description = SERVICES[key][lang]["desc"] if key in SERVICES else t("Automatización, desarrollo web e integraciones para equipos que gestionan solicitudes, clientes y reportes.","Automation, web development and integrations for teams handling inquiries, customers and reports.",lang)
+    description = SERVICES[key][lang]["desc"] if key in SERVICES else t("Webs, automatizaciones e integraciones para pymes: menos tareas a mano y menos datos copiados de un sitio a otro.","Websites, automation and integrations for small businesses: less manual work and less copying data around.",lang)
     languages=''.join('<a data-language="'+l+'" lang="'+l+'" hreflang="'+l+'" href="'+path(key,l)+'"'+(' aria-current="page"' if l==lang else '')+' aria-label="'+("Español" if l=="es" else "English")+'">'+l.upper()+'</a>' for l in ["es","en"])
     nav_items = [("home",t("Inicio","Home",lang)),("services",t("Servicios","Services",lang)),("team",t("Equipo","Team",lang)),("contact",t("Contacto","Contact",lang))]
     nav = ''.join('<a href="'+(path("home",lang)+"#services" if k=="services" else path(k,lang))+'"'+(' class="is-current"' if (k==key or (k=="services" and key in SERVICES)) else '')+'>'+label+'</a>' for k,label in nav_items)

@@ -115,3 +115,20 @@ section.team-profile{padding-block:clamp(32px,4vw,60px)}
 @media(max-width:480px){section.team-profile{padding-block:28px}.team-profile h1{font-size:41px}.team-profile h1:after{height:5px;width:95px;margin-top:13px}.team-intro{font-size:16px;line-height:1.6}.team-card{grid-template-columns:85px minmax(0,1fr) 30px;gap:14px;padding:13px;border-radius:20px}.team-portrait img{width:85px;height:112px;border-radius:15px}.team-portrait{border-radius:15px}.team-card h2{font-size:21px;margin-bottom:8px;letter-spacing:-.6px}.team-role{font-size:13px}.team-card-arrow{width:30px;height:30px}.team-card-arrow svg{width:20px;height:20px}.team-card-rule{margin-top:10px;width:65px;height:4px}}
 @media(max-width:360px){.team-card{grid-template-columns:72px minmax(0,1fr) 26px;gap:10px;padding:11px}.team-portrait img{width:72px;height:100px}.team-card h2{font-size:18px}.team-role{font-size:12px}.team-card-arrow{width:26px;height:26px}.team-profile h1{font-size:37px}}
 .page-team .shell{padding-inline:max(var(--space),calc((100% - 1536px)/2))}@media(min-width:1200px){.team-card{grid-template-columns:180px minmax(0,1fr) 46px;gap:26px;padding:20px}.team-portrait img{width:180px;height:190px}.team-card h2{font-size:32px}.team-role{font-size:20px}.team-card-arrow{width:46px;height:46px}}.page-team .footer-links .text-link+.text-link{border-left:1px solid #a8bdd9;padding-left:22px}
+/* Ejemplos antes/después */
+@media(min-width:361px) and (max-width:800px){.hero h1{max-width:calc(100% - 104px)}}
+.example-label { margin: 20px 0 8px; font-weight: 800; }
+.example { margin: 0 0 20px; display: grid; gap: 12px; }
+.example dt { font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; }
+.example div:last-child dt { color: #078149; }
+.example dd { margin: 4px 0 0; }
+.service-example { padding-top: 48px; }
+.service-example .example { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+/* Proyectos */
+.projects { padding-block: 48px; }
+.project { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 40px; align-items: center; margin-top: 24px; }
+.project img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid #e2eaf2; }
+.project h3 { margin: 4px 0 12px; }
+.project-kind { margin: 0; font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; color: #078149; }
+.project .text-link { display: inline-block; margin-top: 8px; }
+@media(max-width:800px){.project{grid-template-columns:minmax(0,1fr);gap:20px}}

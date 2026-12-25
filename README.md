@@ -17,6 +17,10 @@ Para previsualizar: python3 -m http.server 3000 --directory public.
 
 El generador scripts/build.py es la fuente de las páginas en español e inglés. Textos, rutas equivalentes y metadatos se generan juntos. Se crean páginas por servicio, contacto, equipo y páginas legales. Las páginas legales tienen noindex y no entran en el sitemap.
 
+## Proyectos
+
+La lista PROJECTS de scripts/build.py alimenta la sección de la portada y la página del servicio de cada proyecto. Cada entrada necesita dos capturas en public/images/projects/ (640 y 1280 píxeles de ancho).
+
 ## Contenido del sitio
 
 El equipo muestra a Frank Seguí y Darío Seguí y conserva sus correos de contacto. El aviso legal no publica datos de una sociedad inventada.
@@ -78,4 +82,4 @@ Inicio, servicios y páginas legales utilizan ilustraciones sin texto compartida
 
 ## Estructura compacta
 
-Inicio prioriza la oferta, los entregables por servicio, las preguntas frecuentes y el contacto. Los servicios terminan con un enlace a contacto sin repetir el formulario completo. La página del equipo reúne título, presentación y dos tarjetas con enlace al correo de cada miembro, siguiendo la referencia visual. La demo se retiró de rutas, navegación, código de interacción y generación de capturas.
+Inicio prioriza la oferta, un ejemplo antes/después por servicio (los entregables están en cada página de servicio), las preguntas frecuentes y el contacto. Los servicios terminan con un enlace a contacto sin repetir el formulario completo. La página del equipo reúne título, presentación y dos tarjetas con enlace al correo de cada miembro, siguiendo la referencia visual. La demo se retiró de rutas, navegación, código de interacción y generación de capturas.
